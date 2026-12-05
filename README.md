@@ -47,8 +47,8 @@ are **baked into the executable** (ROM filesystem), so this ships as a
 fixed install path. Just drop it on `PATH`:
 
 ```sh
-# On the SCO box (curl-with-TLS assumed on PATH):
-curl -LO https://github.com/tachytelic/Ghostscript-9.06-for-SCO-OpenServer-5/releases/download/v1.0.0/gs
+# On the SCO box (needs curl 7.88.1 installed — see curl-sco):
+/usr/local/bin/curl -LO https://github.com/tachytelic/Ghostscript-9.06-for-SCO-OpenServer-5/releases/download/v1.0.0/gs
 chmod +x gs
 mv gs /usr/local/bin/gs
 gs --version
